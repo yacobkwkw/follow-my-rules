@@ -1,0 +1,12 @@
+{
+  "name": "follow-my-rules",
+  "version": "0.1.0",
+  "description": "Loads nested CLAUDE.md files and path-scoped rules when Claude Code works through the shell. A hook with zero dependencies.",
+  "bin": { "follow-my-rules": "cli.js" },
+  "files": ["cli.js"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/yacobkwkw/follow-my-rules.git" },
+  "keywords": ["claude-code", "claude", "hooks", "claude-md", "rules", "auto-mode"],
+  "license": "MIT"
+}
